@@ -7,9 +7,8 @@
 - 请求参数
 	<table>
 		<tr><td>字段名</td><td>变量名</td><td>必填</td><td>类型</td><td>示例值</td><td>描述</td></tr>
-		<tr><td>书籍id</td><td>id</td><td>是</td><td>Int</td><td>101</td><td>该书籍在数据库中的索引id</td></tr>
-		<tr><td>10位ISBN代码</td><td>isbn10</td><td>是</td><td>Int</td><td>7115423054</td><td>该书籍的10位ISBN代码</td></tr>
-		<tr><td>13位ISBN代码</td><td>isbn13</td><td>是</td><td>Int</td><td>9787115423054</td><td>该书籍的13位ISBN代码</td></tr>
+		<tr><td>书籍id</td><td>id</td><td>否</td><td>Int</td><td>101</td><td>该书籍在数据库中的索引id</td></tr>
+		<tr><td>13位ISBN代码</td><td>isbn13</td><td>否</td><td>Int</td><td>9787115423054</td><td>该书籍的13位ISBN代码</td></tr>
 	</table>
 
 - 举例如下
