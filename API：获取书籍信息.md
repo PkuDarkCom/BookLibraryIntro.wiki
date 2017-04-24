@@ -3,8 +3,7 @@
 	书籍详情页面显示的各种信息
 - 接口连接
 
-	`GET` Domain/v1/Book/{id}<br>
-	`GET` Domain/v1/Book/{isbn13}<br>
+	`GET` Domain/v1/Book/Info/<br>
 - 请求参数
 	<table>
 		<tr><td>字段名</td><td>变量名</td><td>必填</td><td>类型</td><td>示例值</td><td>描述</td></tr>
@@ -15,8 +14,8 @@
 
 - 举例如下
 
-	`Domain/v1/Book/101`<br>
-	`Domain/v1/Book/9787115423054`<br>
+	`Domain/v1/Book/Info/?id=101`<br>
+	`Domain/v1/Book/Info/?isbn13=9787115423054`<br>
 
 - 返回结果
 
