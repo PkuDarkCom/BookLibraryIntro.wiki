@@ -20,7 +20,7 @@
 3：密码错误
 4：用户已注销  </td></tr>
   <tr><td>返回信息</td><td>msg</td><td>是</td><td>String</td><td>登录成功</td><td></td></tr>
-  <tr><td>返回数据</td><td>data</td><td>否</td><td>String</td><td></td><td>返回数据</td></tr>
+  <tr><td>返回数据</td><td>data</td><td>否</td><td>String</td><td></td><td>见下方</td></tr>
        </table>
   data数据字段
       <table>
