@@ -18,7 +18,7 @@
   <tr><th>字段名</th><th>变量名</th><th>必填</th><th>类型</th><th>示例值</th><th>描述</th></tr>
   <tr><td>返回码</td><td>code</td><td>是</td><td>int</td><td>1</td><td>1:成功 0:失败</td></tr>
   <tr><td>返回信息</td><td>msg</td><td>是</td><td>String</td><td>登录成功</td><td></td></tr>
-  <tr><td>返回数据</td><td>data</td><td>否</td><td>String</td><td></td><td>返回数据</td></tr>
+  <tr><td>返回数据</td><td>data</td><td>否</td><td>String</td><td></td><td></td></tr>
        </table>
 
   示例如下<br>
