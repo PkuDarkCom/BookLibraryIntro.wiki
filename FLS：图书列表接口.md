@@ -1,10 +1,11 @@
 #### 图书列表
 - 应用场景
-
 	图书列表
 - 接口地址
-
-	 /book/bookList
+	 /book/bookListData
+- 请求示例
+        查询全部：http://localhost:8080/book/bookListData
+        条件查询：http://localhost:8080/book/bookListData?shelfType=01&searchContent=%E5%BF%85%E7%84%B6
 - 请求参数
 
 	<table>
@@ -19,7 +20,7 @@
   <tr><td>返回信息</td><td>msg</td><td>是</td><td>String</td><td>查询成功</td><td></td></tr>
   <tr><td>返回数据</td><td>data</td><td>否</td><td>String</td><td></td><td>见下方</td></tr>
        </table>
-  data数据字段
+- data数据字段
       <table>
 <tr><th>字段名</th><th>变量名</th><th>必填</th><th>类型</th><th>示例值</th><th>描述</th></tr>
 <tr><td>图书ID</td><td>bookId</td><td>是</td><td>String</td><td>1</td><td></td></tr>
@@ -31,5 +32,5 @@
   <tr><td>标签</td><td>tags</td><td>是</td><td>String</td><td>未来   互联网   凯文凯利   趋势   人工智能</td><td></td></tr>
        </table>
 
-  示例如下<br>
-  {"code":1,"msg":"查询成功","data":"[{\"image\":\"https://img1.doubanio.com/lpic/s29402699.jpg\",\"author\":\"[美] 凯文·凯利\",\"rating\":\"8.5\",\"bookId\":\"1\",\"shelfName\":\"书房\",\"bookTitle\":\"必然\",\"tags\":\" 未来   互联网   凯文凯利   趋势   人工智能 \"}]"}
+  返回示例<br>
+  
