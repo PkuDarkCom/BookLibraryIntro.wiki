@@ -17,9 +17,14 @@
 - 返回结果
        <table>
   <tr><th>字段名</th><th>变量名</th><th>必填</th><th>类型</th><th>示例值</th><th>描述</th></tr>
-  <tr><td>返回码</td><td>code</td><td>是</td><td>int</td><td>1</td><td>1：操作成功(收藏/在读/已读)
+  <tr><td>返回码</td><td>code</td><td>是</td><td>int</td><td>1</td><td>
+
+    1：操作成功(收藏/在读/已读)
+
     2：您已收藏该图书
+
     3：您已开始阅读该图书
+
     4：您已读完该图书
 </td></tr>
   <tr><td>返回信息</td><td>msg</td><td>是</td><td>String</td><td>登录成功</td><td></td></tr>
