@@ -1,10 +1,9 @@
 #### 更新图书阅读状态
-- 应用场景
+- 应用场景：用户点击收藏、阅读、已读图书调用该接口
+- 接口地址：/book/updateReadStatus
+- 请求示例
 
-	用户点击收藏、阅读、已读图书调用该接口
-- 接口地址
-
-	 /book/updateReadStatus
+      http://localhost:8080/book/updateReadStatus?bookId=1&userId=1&operationType=2
 - 请求参数
 
 	<table>
@@ -22,3 +21,5 @@
        </table>
 
   示例如下<br>
+
+    {"code":1,"msg":"更新成功","data":null}
