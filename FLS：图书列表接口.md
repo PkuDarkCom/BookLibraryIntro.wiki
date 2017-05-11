@@ -1,8 +1,6 @@
 #### 图书列表
-- 应用场景
-	图书列表
-- 接口地址
-	 /book/bookListData
+- 应用场景：图书列表
+- 接口地址：/book/bookListData
 - 请求示例
         
         查询全部：http://localhost:8080/book/bookListData
