@@ -4,6 +4,7 @@
 - 接口地址
 	 /book/bookListData
 - 请求示例
+        
         查询全部：http://localhost:8080/book/bookListData
 
         条件查询：http://localhost:8080/book/bookListData?shelfType=01&searchContent=%E5%BF%85%E7%84%B6
