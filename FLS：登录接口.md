@@ -1,10 +1,7 @@
 #### 用户登录
-- 应用场景
-
-	用户登录
-- 接口地址
-
-	 /login/checkLogin
+- 应用场景：用户登录
+- 接口地址：/login/checkLogin
+- 请求示例：http://localhost:8080/login/checkLogin?loginName=admin&loginPwd=123456
 - 请求参数
 
 	<table>
@@ -35,3 +32,5 @@
        </table>
 
   示例如下<br>
+
+         {"code":1,"msg":"登录成功","data":{"userName":"admin","phoneNo":"18888888888"}}
